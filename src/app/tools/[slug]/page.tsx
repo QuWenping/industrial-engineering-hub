@@ -14,9 +14,12 @@ import {
 } from "@/components/ui/breadcrumb";
 import { CalculatorCard } from "@/components/calculator/CalculatorCard";
 import { EngineeringCTA } from "@/components/EngineeringCTA";
+import { SafeCalculatorMarkdown } from "@/components/content/SafeCalculatorMarkdown";
 import { RelatedGuides } from "@/components/calculator/RelatedGuides";
 import { constructMetadata, schemaBreadcrumb, schemaSoftwareApplication, schemaFAQ } from "@/components/seo/SEO";
+import { applyApprovedTitleOverride } from "@/lib/seo/approved-title-overrides";
 import { getCalculatorBySlug, getAllCalculatorSlugs } from "@/lib/calculator/loader";
+import { getAllDocSlugs } from "@/lib/mdx";
 import { getMaterialOptions } from "@/lib/calculator/materials";
 import { getRelatedGuidesForCalculator } from "@/lib/seo/calculator-guide-relationships";
 import { ChevronRight } from "lucide-react";
@@ -25,6 +28,37 @@ import { ChevronRight } from "lucide-react";
 type Props = {
   params: Promise<{ slug: string }>;
 };
+
+const STATIC_CALCULATOR_CONTENT_PATHS = [
+  "/",
+  "/about",
+  "/contact",
+  "/data-sources",
+  "/disclaimer",
+  "/editorial-process",
+  "/enterprise",
+  "/guides",
+  "/industries",
+  "/materials",
+  "/methodology",
+  "/privacy",
+  "/projects",
+  "/reference",
+  "/services",
+  "/terms",
+  "/tools",
+  "/tools/metal-weight-cluster",
+  "/tools/pipe-flow-cluster",
+  "/tools/pressure-vessel-cluster",
+];
+
+const KNOWN_CALCULATOR_CONTENT_PATHS: ReadonlySet<string> = new Set([
+  ...STATIC_CALCULATOR_CONTENT_PATHS,
+  ...getAllCalculatorSlugs().map((slug) => `/tools/${slug}`),
+  ...["guides", "materials", "industries", "services", "projects"].flatMap((dir) =>
+    getAllDocSlugs(dir).map((slug) => `/${dir}/${slug}`),
+  ),
+]);
 
 export async function generateStaticParams() {
   const slugs = getAllCalculatorSlugs();
@@ -36,13 +70,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const calc = getCalculatorBySlug(slug);
   if (!calc) return constructMetadata({ title: "Calculator Not Found", description: "The requested calculator could not be found.", path: `/tools/${slug}` });
 
-  return constructMetadata({
-    title: calc.seo.title,
-    description: calc.seo.description,
-    path: `/tools/${slug}`,
-    type: "software-application",
-    keywords: [calc.seo.keyword, calc.category.toLowerCase(), "engineering calculator"],
-  });
+  return applyApprovedTitleOverride(
+    `/tools/${slug}`,
+    constructMetadata({
+      title: calc.seo.title,
+      description: calc.seo.description,
+      path: `/tools/${slug}`,
+      type: "software-application",
+      keywords: [calc.seo.keyword, calc.category.toLowerCase(), "engineering calculator"],
+    }),
+  );
 }
 
 export default async function CalculatorPage({ params }: Props) {
@@ -190,9 +227,10 @@ export default async function CalculatorPage({ params }: Props) {
                 <div key={i}>
                   <section>
                     <h2 className="text-xl font-bold text-navy mb-3">{s.heading}</h2>
-                    {s.body.split("\n").map((line, j) => (
-                      <p key={j} className="text-muted-foreground leading-relaxed mb-3">{line}</p>
-                    ))}
+                    <SafeCalculatorMarkdown
+                      source={s.body}
+                      knownPaths={KNOWN_CALCULATOR_CONTENT_PATHS}
+                    />
                   </section>
                   <Separator />
                 </div>

@@ -10,6 +10,7 @@ import {
 } from "@/components/ui/breadcrumb";
 import { getAllDocSlugs, getDocBySlug } from "@/lib/mdx";
 import { constructMetadata, schemaArticle, schemaBreadcrumb, BASE_URL } from "@/components/seo/SEO";
+import { applyApprovedTitleOverride } from "@/lib/seo/approved-title-overrides";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -26,13 +27,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const doc = await getDocBySlug(slug, "projects", "/projects");
   if (!doc) return constructMetadata({ title: "Project Not Found", description: "", path: `/projects/${slug}` });
-  return constructMetadata({
-    title: doc.frontmatter.title,
-    description: doc.frontmatter.description,
-    path: `/projects/${slug}`,
-    type: "article",
-    keywords: [doc.frontmatter.title, "engineering project", "case study", doc.frontmatter.category || ""],
-  });
+  return applyApprovedTitleOverride(
+    `/projects/${slug}`,
+    constructMetadata({
+      title: doc.frontmatter.title,
+      description: doc.frontmatter.description,
+      path: `/projects/${slug}`,
+      type: "article",
+      keywords: [doc.frontmatter.title, "engineering project", "case study", doc.frontmatter.category || ""],
+    }),
+  );
 }
 
 export default async function ProjectPage({ params }: Props) {

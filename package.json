@@ -11,6 +11,9 @@
     "db:studio": "prisma studio",
     "db:seed": "tsx prisma/seed.ts",
     "test:calculators": "tsx scripts/test-calculators.ts",
+    "test:safe-markdown": "node --conditions=import --import tsx scripts/test-safe-markdown.tsx",
+    "test:related-resolver": "node --conditions=import --import tsx scripts/test-related-resolver.ts",
+    "test:seo-title": "node --conditions=import --import tsx scripts/test-approved-title-overrides.ts",
     "indexnow:submit": "tsx scripts/indexnow-submit.ts",
     "postinstall": "prisma generate"
   },

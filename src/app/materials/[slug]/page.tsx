@@ -16,10 +16,14 @@ import { ChevronRight, Calendar, BookOpen } from "lucide-react";
 import { getAllDocSlugs, getDocBySlug, getAllDocMeta, readMDXFile } from "@/lib/mdx";
 import { getMaterialById } from "@/lib/calculator/materials";
 import { constructMetadata, schemaArticle, schemaBreadcrumb, schemaDataset, schemaFAQ } from "@/components/seo/SEO";
+import { applyApprovedTitleOverride } from "@/lib/seo/approved-title-overrides";
 import { extractFaqItems } from "@/lib/seo/faq";
 import { mdxComponents } from "@/components/mdx/MDXComponents";
+import { getRelatedTitleRegistry, resolveRelatedLinks } from "@/lib/seo/related-links";
 
 type Props = { params: Promise<{ slug: string }> };
+
+const RELATED_TITLE_REGISTRY = getRelatedTitleRegistry();
 
 // Force SSG at build time — no runtime MDX compile, no DB round-trips.
 export const dynamic = "force-static";
@@ -35,14 +39,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const doc = await getDocBySlug(slug, "materials", "/materials");
   if (!doc) return constructMetadata({ title: "Material Not Found", description: "The requested material could not be found.", path: `/materials/${slug}` });
 
-  return constructMetadata({
-    title: doc.frontmatter.title,
-    description: doc.frontmatter.description,
-    path: `/materials/${slug}`,
-    type: "article",
-    keywords: doc.frontmatter.keywords || ["material properties", doc.frontmatter.category || "engineering materials"],
-    modifiedTime: doc.frontmatter.updated,
-  });
+  return applyApprovedTitleOverride(
+    `/materials/${slug}`,
+    constructMetadata({
+      title: doc.frontmatter.title,
+      description: doc.frontmatter.description,
+      path: `/materials/${slug}`,
+      type: "article",
+      keywords: doc.frontmatter.keywords || ["material properties", doc.frontmatter.category || "engineering materials"],
+      modifiedTime: doc.frontmatter.updated,
+    }),
+  );
 }
 
 export default async function MaterialPage({ params }: Props) {
@@ -51,6 +58,9 @@ export default async function MaterialPage({ params }: Props) {
   if (!doc) notFound();
 
   const { frontmatter, content } = doc;
+  const relatedLinks = frontmatter.related
+    ? resolveRelatedLinks(frontmatter.related, RELATED_TITLE_REGISTRY)
+    : [];
   const materialData = getMaterialById(slug);
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.industrialengineeringstudio.com";
   const pageUrl = `${baseUrl}/materials/${slug}`;
@@ -169,11 +179,11 @@ export default async function MaterialPage({ params }: Props) {
           <section>
             <h2 className="text-xl font-bold text-navy mb-4">Related Calculators & Guides</h2>
             <div className="grid sm:grid-cols-2 gap-3">
-              {frontmatter.related.map((rel) => (
-                <Link key={rel} href={rel.startsWith("/") ? rel : `/tools/${rel}`}>
+              {relatedLinks.map((link) => (
+                <Link key={`${link.index}-${link.href}`} href={link.href}>
                   <Card className="card-hover border-border/60">
                     <CardContent className="p-4 text-sm text-navy hover:text-engineering-blue">
-                      {rel}
+                      {link.label}
                     </CardContent>
                   </Card>
                 </Link>

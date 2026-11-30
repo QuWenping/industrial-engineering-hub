@@ -15,9 +15,13 @@ import {
 import { ChevronRight, Calendar, BookOpen } from "lucide-react";
 import { getAllDocSlugs, getDocBySlug, getAllDocMeta } from "@/lib/mdx";
 import { constructMetadata, schemaArticle, schemaBreadcrumb, schemaFAQ } from "@/components/seo/SEO";
+import { applyApprovedTitleOverride } from "@/lib/seo/approved-title-overrides";
 import { mdxComponents } from "@/components/mdx/MDXComponents";
+import { getRelatedTitleRegistry, resolveRelatedLinks } from "@/lib/seo/related-links";
 
 type Props = { params: Promise<{ slug: string }> };
+
+const RELATED_TITLE_REGISTRY = getRelatedTitleRegistry();
 
 // Force SSG at build time — no runtime MDX compile, no DB round-trips.
 export const dynamic = "force-static";
@@ -33,14 +37,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const doc = await getDocBySlug(slug, "guides", "/guides");
   if (!doc) return constructMetadata({ title: "Guide Not Found", description: "The requested guide could not be found.", path: `/guides/${slug}` });
 
-  return constructMetadata({
-    title: doc.frontmatter.title,
-    description: doc.frontmatter.description,
-    path: `/guides/${slug}`,
-    type: "article",
-    keywords: doc.frontmatter.keywords || ["engineering guide", doc.frontmatter.category || "industrial engineering"],
-    modifiedTime: doc.frontmatter.updated,
-  });
+  return applyApprovedTitleOverride(
+    `/guides/${slug}`,
+    constructMetadata({
+      title: doc.frontmatter.title,
+      description: doc.frontmatter.description,
+      path: `/guides/${slug}`,
+      type: "article",
+      keywords: doc.frontmatter.keywords || ["engineering guide", doc.frontmatter.category || "industrial engineering"],
+      modifiedTime: doc.frontmatter.updated,
+    }),
+  );
 }
 
 export default async function GuidePage({ params }: Props) {
@@ -49,6 +56,9 @@ export default async function GuidePage({ params }: Props) {
   if (!doc) notFound();
 
   const { frontmatter, content } = doc;
+  const relatedLinks = frontmatter.related
+    ? resolveRelatedLinks(frontmatter.related, RELATED_TITLE_REGISTRY)
+    : [];
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.industrialengineeringstudio.com";
   const pageUrl = `${baseUrl}/guides/${slug}`;
 
@@ -123,11 +133,11 @@ export default async function GuidePage({ params }: Props) {
           <section>
             <h2 className="text-xl font-bold text-navy mb-4">Related Guides & Tools</h2>
             <div className="grid sm:grid-cols-2 gap-3">
-              {frontmatter.related.map((rel) => (
-                <Link key={rel} href={rel.startsWith("/") ? rel : `/tools/${rel}`}>
+              {relatedLinks.map((link) => (
+                <Link key={`${link.index}-${link.href}`} href={link.href}>
                   <Card className="card-hover border-border/60">
                     <CardContent className="p-4 text-sm text-navy hover:text-engineering-blue">
-                      {rel}
+                      {link.label}
                     </CardContent>
                   </Card>
                 </Link>

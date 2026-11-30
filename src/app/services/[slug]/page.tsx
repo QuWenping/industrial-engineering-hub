@@ -21,6 +21,7 @@ import {
   schemaEngineeringService,
   BASE_URL,
 } from "@/components/seo/SEO";
+import { applyApprovedTitleOverride } from "@/lib/seo/approved-title-overrides";
 import { mdxComponents } from "@/components/mdx/MDXComponents";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -39,13 +40,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const doc = await getDocBySlug(slug, "services", "/services");
   if (!doc) return constructMetadata({ title: "Service Not Found", description: "", path: `/services/${slug}` });
 
-  return constructMetadata({
-    title: doc.frontmatter.title,
-    description: doc.frontmatter.description,
-    path: `/services/${slug}`,
-    type: "article",
-    keywords: [doc.frontmatter.title, "industrial engineering", "engineering services"],
-  });
+  return applyApprovedTitleOverride(
+    `/services/${slug}`,
+    constructMetadata({
+      title: doc.frontmatter.title,
+      description: doc.frontmatter.description,
+      path: `/services/${slug}`,
+      type: "article",
+      keywords: [doc.frontmatter.title, "industrial engineering", "engineering services"],
+    }),
+  );
 }
 
 export default async function ServicePage({ params }: Props) {

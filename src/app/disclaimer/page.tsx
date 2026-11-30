@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
 import { constructMetadata } from "@/components/seo/SEO";
+import { applyApprovedTitleOverride } from "@/lib/seo/approved-title-overrides";
 import { Badge } from "@/components/ui/badge";
 import { AlertTriangle } from "lucide-react";
 
-export const metadata: Metadata = constructMetadata({
-  title: "Disclaimer — Engineering Calculations",
-  description: "Important disclaimer: engineering calculations on this site are for reference only and must be verified by qualified engineers.",
-  path: "/disclaimer",
-});
+export const metadata: Metadata = applyApprovedTitleOverride(
+  "/disclaimer",
+  constructMetadata({
+    title: "Disclaimer — Engineering Calculations",
+    description: "Important disclaimer: engineering calculations on this site are for reference only and must be verified by qualified engineers.",
+    path: "/disclaimer",
+  }),
+);
 
 export default function DisclaimerPage() {
   return (
