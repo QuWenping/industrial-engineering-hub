@@ -1,0 +1,40 @@
+BASELINE_TIME=2026-11-30T11:31:51.6871793+08:00 REPO=E:\Projects\industrial-engineering-hub-seo BRANCH=main HEAD=e14d8a7ca31c843097f0cdcd6622cb8695b059e3 STATUS_LINES=39 STAGED_LINES=0 DIESEL_SHA256=81a87ad7cf805733fc3a3eeb66e1ba7aa29f2bcd20a196f7e63452532db3abee  --- GIT STATUS ---
+ M package.json
+ M src/app/disclaimer/page.tsx
+ M src/app/guides/[slug]/page.tsx
+ M src/app/materials/[slug]/page.tsx
+ M src/app/projects/[slug]/page.tsx
+ M src/app/services/[slug]/page.tsx
+ M src/app/tools/[slug]/page.tsx
+?? docs/seo/batch-0/BATCH_0_FINAL_ACCEPTANCE.md
+?? docs/seo/batch-0/evidence/BATCH0_TEST_COMMAND_RESULTS.json
+?? docs/seo/batch-1/BATCH_1_BASELINE.md
+?? docs/seo/batch-1/BATCH_1_GIT_BASELINE.md
+?? docs/seo/batch-1/BATCH_1_GSC_BASELINE.csv
+?? docs/seo/batch-1/BATCH_1_KEYWORD_TRACKING.csv
+?? docs/seo/batch-1/BATCH_1_OWNER_REVIEW_REQUEST.md
+?? docs/seo/batch-1/BATCH_1_PHASE_2_OWNER_REVIEW_REQUEST.md
+?? docs/seo/batch-1/BATCH_1_PHASE_3_IMPLEMENTATION_REPORT.md
+?? docs/seo/batch-1/DIESEL_PAGE_AUDIT.md
+?? docs/seo/batch-1/TANK_WEIGHT_PAGE_AUDIT.md
+?? docs/seo/batch-1/TANK_WEIGHT_PROTECTED_SCOPE.md
+?? docs/seo/batch-1/engineering-review/DIESEL_SG_API_DATA_REVIEW.md
+?? docs/seo/batch-1/engineering-review/TANK_WEIGHT_890_963_RECONCILIATION.md
+?? docs/seo/batch-1/evidence/LIVE_DIESEL_BASELINE.html
+?? docs/seo/batch-1/evidence/LIVE_TANK_WEIGHT_BASELINE.html
+?? docs/seo/batch-1/evidence/phase3/00_DIESEL_BEFORE.mdx
+?? docs/seo/batch-1/proposals/DIESEL_CONTENT_EXACT_DIFF.md
+?? docs/seo/batch-1/proposals/DIESEL_CONTENT_PROPOSAL.md
+?? docs/seo/batch-1/proposals/DIESEL_INTERNAL_LINK_EXACT_DIFF.md
+?? docs/seo/batch-1/proposals/DIESEL_INTERNAL_LINK_PROPOSAL.md
+?? docs/seo/batch-1/proposals/DIESEL_TITLE_PROPOSAL.md
+?? docs/seo/batch-1/proposals/TANK_WEIGHT_CONTENT_EXACT_DIFF.md
+?? docs/seo/batch-1/proposals/TANK_WEIGHT_CONTENT_PROPOSAL.md
+?? docs/seo/batch-1/proposals/TANK_WEIGHT_UX_PROPOSAL.md
+?? scripts/test-approved-title-overrides.ts
+?? scripts/test-related-resolver.ts
+?? scripts/test-safe-markdown.tsx
+?? src/components/content/SafeCalculatorMarkdown.tsx
+?? src/components/content/safe-markdown-core.tsx
+?? src/lib/seo/approved-title-overrides.ts
+?? src/lib/seo/related-links.ts

@@ -1,0 +1,14 @@
+diff --git "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\02_DIESEL_AFTER_D_LINK_02.mdx" "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\03_DIESEL_AFTER_D_LINK_03.mdx"
+index 51be08a..90e2541 100644
+--- "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\02_DIESEL_AFTER_D_LINK_02.mdx"
++++ "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\03_DIESEL_AFTER_D_LINK_03.mdx"
+@@ -187,6 +187,9 @@ Example: 1000 liters of diesel at 20°C:
+ - Underground tanks: double-wall with leak detection
+ - Above-ground tanks: dyke/bund capacity ≥ 110% of largest tank
+ 
++For storage-tank geometry, design pressure, and material-selection fundamentals,
++see [Tank and Vessel Design Basics](/guides/tank-design-basics).
++
+ ### Material Compatibility
+ - Carbon steel: standard for diesel storage (no corrosion issues with ULSD)
+ - Stainless steel 304/316: for biodiesel blends (B20+ may affect elastomers)

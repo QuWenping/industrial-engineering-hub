@@ -1,0 +1,13 @@
+diff --git "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\04_DIESEL_AFTER_D_TEXT_01.mdx" "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\05_DIESEL_FINAL.mdx"
+index 81204f9..dc222a0 100644
+--- "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\04_DIESEL_AFTER_D_TEXT_01.mdx"
++++ "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\05_DIESEL_FINAL.mdx"
+@@ -205,7 +205,7 @@ Standard #2 diesel density is 820-845 kg/m³ at 15°C (EN590 specification). At
+ One liter of diesel at 20°C weighs approximately 0.84 kg (840 grams). This is lighter than water (1.0 kg/L) but heavier than gasoline (~0.74 kg/L).
+ 
+ **What is the specific gravity of diesel?**
+-Specific gravity (SG) of diesel at 15°C is typically 0.82-0.845 (relative to water at 4°C). API gravity is approximately 36-38 degrees.
++Specific gravity (SG) of diesel at 15°C is typically 0.82-0.845 (relative to water at 4°C). API gravity is approximately 36-38 degrees. These are typical reference ranges; verify the applicable grade, reference temperature, test method, and governing specification for the intended use.
+ 
+ **How does temperature affect diesel density?**
+ Diesel density decreases by approximately 0.7 kg/m³ per 1°C increase in temperature. At 40°C, diesel density drops to ~823 kg/m³. This correction is critical for fuel custody transfer.

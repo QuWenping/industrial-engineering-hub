@@ -1,0 +1,30 @@
+[
+  {
+    "Command": "npm run test:calculators",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T11:33:11.4607236+08:00",
+    "FinishedAt": "2026-11-30T11:33:24.8185431+08:00",
+    "LogFile": "test_calculators.log"
+  },
+  {
+    "Command": "npm run test:safe-markdown",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T11:33:24.8573015+08:00",
+    "FinishedAt": "2026-11-30T11:33:33.6497024+08:00",
+    "LogFile": "test_safe-markdown.log"
+  },
+  {
+    "Command": "npm run test:related-resolver",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T11:33:33.6525714+08:00",
+    "FinishedAt": "2026-11-30T11:33:35.0686081+08:00",
+    "LogFile": "test_related-resolver.log"
+  },
+  {
+    "Command": "npm run test:seo-title",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T11:33:35.0708715+08:00",
+    "FinishedAt": "2026-11-30T11:33:35.4470656+08:00",
+    "LogFile": "test_seo-title.log"
+  }
+]

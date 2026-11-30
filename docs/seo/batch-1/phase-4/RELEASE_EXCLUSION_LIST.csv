@@ -1,0 +1,2 @@
+"Decision","Path","Reason","RequiredOwnerAction"
+"NO_EXCLUSIONS","(none)","All 82 status entries are assigned to Commit A or Commit B; no HOLD or EXCLUDE file was identified.","Review Commit A and Commit B whitelists separately; commit and push remain unauthorized."

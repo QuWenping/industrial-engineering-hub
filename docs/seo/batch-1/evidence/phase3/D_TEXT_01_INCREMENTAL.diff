@@ -1,0 +1,13 @@
+diff --git "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\03_DIESEL_AFTER_D_LINK_03.mdx" "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\04_DIESEL_AFTER_D_TEXT_01.mdx"
+index 90e2541..81204f9 100644
+--- "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\03_DIESEL_AFTER_D_LINK_03.mdx"
++++ "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\04_DIESEL_AFTER_D_TEXT_01.mdx"
+@@ -32,7 +32,7 @@ Diesel fuel is a middle-distillate petroleum product (boiling range ~180-360°C,
+ | B5 / B20 | 5% / 20% biodiesel in petroleum diesel | 835-850 / 840-860 kg/m³ | Fleet blends, renewable mandates |
+ | B100 (FAME) | 100% fatty acid methyl ester | 860-900 kg/m³ (EN 14214) | Dedicated biodiesel engines |
+ 
+-Two grades that look identical on a specification sheet can differ in density by 40-60 kg/m³, which is 5-7% of the delivered mass. On a 30,000 L delivery that is roughly 1.5-2 tonnes, so always state the grade and the reference temperature (15°C in ISO/EN practice, 20°C in lab data) when quoting a diesel density value.
++Two grades that look identical on a specification sheet can differ in density by 40-60 kg/m³, which is 5-7% of the delivered mass. On a 30,000 L delivery that is roughly 1.5-2 tonnes, so always state the grade and the reference temperature (15°C in ISO/EN practice, 20°C in lab data) when quoting a diesel density value. For purchasing, custody-transfer, or compliance decisions, verify the applicable grade, reference temperature, test method, and governing specification rather than relying only on a generic handbook range.
+ 
+ ## Physical Properties (#2 Diesel, 15°C)
+ 

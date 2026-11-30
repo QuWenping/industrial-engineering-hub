@@ -1,0 +1,6 @@
+ID,Status,ProductFile,ApprovedContent,IncrementalDiff,Verification
+D-LINK-01,IMPLEMENTED,content/materials/diesel.mdx,Pump Selection Guide link to /guides/pump-selection-guide,evidence/phase3/D_LINK_01_INCREMENTAL.diff,Target exists; path count 1
+D-LINK-02,IMPLEMENTED,content/materials/diesel.mdx,Pipe Pressure Drop Calculation Guide link to /guides/pressure-drop-pipes,evidence/phase3/D_LINK_02_INCREMENTAL.diff,Target exists; path count 1
+D-LINK-03,IMPLEMENTED,content/materials/diesel.mdx,Tank and Vessel Design Basics link to /guides/tank-design-basics,evidence/phase3/D_LINK_03_INCREMENTAL.diff,Target exists; path count 1
+D-TEXT-01,IMPLEMENTED,content/materials/diesel.mdx,Purchasing/custody-transfer/compliance boundary,evidence/phase3/D_TEXT_01_INCREMENTAL.diff,Approved sentence present once
+D-TEXT-02,IMPLEMENTED,content/materials/diesel.mdx,Generic FAQ use boundary with SG/API values unchanged,evidence/phase3/D_TEXT_02_INCREMENTAL.diff,SG/API strings remain byte-for-byte unchanged

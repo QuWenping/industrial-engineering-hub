@@ -1,0 +1,56 @@
+[
+  {
+    "Name": "test:calculators",
+    "Command": "npm run test:calculators",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T10:11:06.4800346+08:00",
+    "FinishedAt": "2026-11-30T10:11:10.6401658+08:00",
+    "Log": "E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-0\\evidence\\test-calculators.log",
+    "Tail": "✅ pressure-unit-converter: 100.00 (expected 100)\n\n72 passed, 0 failed, 0 errors, total 72\n[0x7FFEA7A373F0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A37210] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A373B0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A34CA0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A32790] ANOMALY: meaningless REX prefix used"
+  },
+  {
+    "Name": "test:safe-markdown",
+    "Command": "npm run test:safe-markdown",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T10:11:10.6572868+08:00",
+    "FinishedAt": "2026-11-30T10:11:13.8545188+08:00",
+    "Log": "E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-0\\evidence\\test-safe-markdown.log",
+    "Tail": "PASS all current calculator Markdown links resolve to known content paths\n\n16 passed, 0 failed\n[0x7FFEA7A373F0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A37210] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A373B0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A34CA0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A32790] ANOMALY: meaningless REX prefix used"
+  },
+  {
+    "Name": "test:related-resolver",
+    "Command": "npm run test:related-resolver",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T10:11:13.8567371+08:00",
+    "FinishedAt": "2026-11-30T10:11:17.0493006+08:00",
+    "Log": "E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-0\\evidence\\test-related-resolver.log",
+    "Tail": "PASS Calculator related output does not change href\n\n19 passed, 0 failed\n[0x7FFEA7A373F0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A37210] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A373B0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A34CA0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A32790] ANOMALY: meaningless REX prefix used"
+  },
+  {
+    "Name": "test:seo-title",
+    "Command": "npm run test:seo-title",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T10:11:17.0506466+08:00",
+    "FinishedAt": "2026-11-30T10:11:19.4663957+08:00",
+    "Log": "E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-0\\evidence\\test-seo-title.log",
+    "Tail": "npm notice run industrial-engineering-hub@0.1.0 test:seo-title\nnpm notice run node --conditions=import --import tsx scripts/test-approved-title-overrides.ts\nPATCH B SEO title tests PASS: 56 exact page overrides, 8 non-whitelist guards\n[0x7FFEA7A373F0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A37210] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A373B0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A34CA0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A32790] ANOMALY: meaningless REX prefix used"
+  },
+  {
+    "Name": "build",
+    "Command": "npm run build",
+    "ExitCode": 0,
+    "StartedAt": "2026-11-30T10:11:19.4680495+08:00",
+    "FinishedAt": "2026-11-30T10:11:38.7371547+08:00",
+    "Log": "E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-0\\evidence\\build.log",
+    "Tail": "●  (SSG)      prerendered as static HTML (uses generateStaticParams)\nƒ  (Dynamic)  server-rendered on demand\n\n[0x7FFEA7A373F0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A37210] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A373B0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A34CA0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A32790] ANOMALY: meaningless REX prefix used"
+  },
+  {
+    "Name": "lint",
+    "Command": "npm run lint",
+    "ExitCode": 1,
+    "StartedAt": "2026-11-30T10:11:38.7387229+08:00",
+    "FinishedAt": "2026-11-30T10:11:46.7941975+08:00",
+    "Log": "E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-0\\evidence\\lint.log",
+    "Tail": "✖ 201 problems (112 errors, 89 warnings)\n  4 errors and 0 warnings potentially fixable with the `--fix` option.\n\n[0x7FFEA7A373F0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A37210] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A373B0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A34CA0] ANOMALY: meaningless REX prefix used\n[0x7FFEA7A32790] ANOMALY: meaningless REX prefix used"
+  }
+]

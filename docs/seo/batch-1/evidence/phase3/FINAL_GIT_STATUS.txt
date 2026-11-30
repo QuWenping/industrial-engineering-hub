@@ -1,0 +1,77 @@
+FINAL_VALIDATION_TIME=2026-11-30T11:38:13.0511751+08:00 BRANCH=main HEAD=e14d8a7ca31c843097f0cdcd6622cb8695b059e3 STATUS_LINES=66 STAGED_FILES=0 DIFF_CHECK_EXIT=0 CACHED_DIFF_CHECK_EXIT=0 UNEXPECTED_TRACKED_PRODUCT_CHANGES=0 DIESEL_SHA256=415240a7dfe01336b3fa456f6031c974e7eb35b9fcfa1e03eb573088adf79303  --- TRACKED DIFF FILES ---
+content/materials/diesel.mdx
+package.json
+src/app/disclaimer/page.tsx
+src/app/guides/[slug]/page.tsx
+src/app/materials/[slug]/page.tsx
+src/app/projects/[slug]/page.tsx
+src/app/services/[slug]/page.tsx
+src/app/tools/[slug]/page.tsx
+
+--- STATUS ---
+ M content/materials/diesel.mdx
+ M package.json
+ M src/app/disclaimer/page.tsx
+ M src/app/guides/[slug]/page.tsx
+ M src/app/materials/[slug]/page.tsx
+ M src/app/projects/[slug]/page.tsx
+ M src/app/services/[slug]/page.tsx
+ M src/app/tools/[slug]/page.tsx
+?? docs/seo/batch-0/BATCH_0_FINAL_ACCEPTANCE.md
+?? docs/seo/batch-0/evidence/BATCH0_TEST_COMMAND_RESULTS.json
+?? docs/seo/batch-1/BATCH_1_BASELINE.md
+?? docs/seo/batch-1/BATCH_1_GIT_BASELINE.md
+?? docs/seo/batch-1/BATCH_1_GSC_BASELINE.csv
+?? docs/seo/batch-1/BATCH_1_KEYWORD_TRACKING.csv
+?? docs/seo/batch-1/BATCH_1_OWNER_REVIEW_REQUEST.md
+?? docs/seo/batch-1/BATCH_1_PHASE_2_OWNER_REVIEW_REQUEST.md
+?? docs/seo/batch-1/BATCH_1_PHASE_3_IMPLEMENTATION_REPORT.md
+?? docs/seo/batch-1/DIESEL_PAGE_AUDIT.md
+?? docs/seo/batch-1/TANK_WEIGHT_PAGE_AUDIT.md
+?? docs/seo/batch-1/TANK_WEIGHT_PROTECTED_SCOPE.md
+?? docs/seo/batch-1/approvals/BATCH_1_OWNER_AUTHORIZATION_V1.md
+?? docs/seo/batch-1/approvals/DIESEL_MDX_CONTROLLED_BASELINE_V2.md
+?? docs/seo/batch-1/engineering-review/DIESEL_SG_API_DATA_REVIEW.md
+?? docs/seo/batch-1/engineering-review/TANK_WEIGHT_890_963_RECONCILIATION.md
+?? docs/seo/batch-1/evidence/LIVE_DIESEL_BASELINE.html
+?? docs/seo/batch-1/evidence/LIVE_TANK_WEIGHT_BASELINE.html
+?? docs/seo/batch-1/evidence/phase3/00_DIESEL_BEFORE.mdx
+?? docs/seo/batch-1/evidence/phase3/00_GIT_BASELINE.txt
+?? docs/seo/batch-1/evidence/phase3/00_PROTECTED_ASSETS_BEFORE.csv
+?? docs/seo/batch-1/evidence/phase3/01_DIESEL_AFTER_D_LINK_01.mdx
+?? docs/seo/batch-1/evidence/phase3/01_PROTECTED_ASSETS_AFTER.csv
+?? docs/seo/batch-1/evidence/phase3/02_DIESEL_AFTER_D_LINK_02.mdx
+?? docs/seo/batch-1/evidence/phase3/03_DIESEL_AFTER_D_LINK_03.mdx
+?? docs/seo/batch-1/evidence/phase3/04_DIESEL_AFTER_D_TEXT_01.mdx
+?? docs/seo/batch-1/evidence/phase3/05_DIESEL_FINAL.mdx
+?? docs/seo/batch-1/evidence/phase3/APPROVED_SCOPE_EXACT_MATCH.json
+?? docs/seo/batch-1/evidence/phase3/BUILD_RESULT.json
+?? docs/seo/batch-1/evidence/phase3/DIESEL_SHA256_COMPARISON.md
+?? docs/seo/batch-1/evidence/phase3/D_LINK_01_INCREMENTAL.diff
+?? docs/seo/batch-1/evidence/phase3/D_LINK_02_INCREMENTAL.diff
+?? docs/seo/batch-1/evidence/phase3/D_LINK_03_INCREMENTAL.diff
+?? docs/seo/batch-1/evidence/phase3/D_TEXT_01_INCREMENTAL.diff
+?? docs/seo/batch-1/evidence/phase3/D_TEXT_02_INCREMENTAL.diff
+?? docs/seo/batch-1/evidence/phase3/FINAL_DIESEL_DIFF.diff
+?? docs/seo/batch-1/evidence/phase3/FINAL_DIESEL_DIFF_FROM_GIT.diff
+?? docs/seo/batch-1/evidence/phase3/FINAL_GIT_STATUS.txt
+?? docs/seo/batch-1/evidence/phase3/FOCUSED_TEST_RESULTS.json
+?? docs/seo/batch-1/evidence/phase3/IMPLEMENTATION_ID_MATRIX.csv
+?? docs/seo/batch-1/evidence/phase3/LINT_RESULT.json
+?? docs/seo/batch-1/evidence/phase3/PROTECTED_ASSET_COMPARISON.csv
+?? docs/seo/batch-1/evidence/phase3/TEST_EVIDENCE.md
+?? docs/seo/batch-1/proposals/DIESEL_CONTENT_EXACT_DIFF.md
+?? docs/seo/batch-1/proposals/DIESEL_CONTENT_PROPOSAL.md
+?? docs/seo/batch-1/proposals/DIESEL_INTERNAL_LINK_EXACT_DIFF.md
+?? docs/seo/batch-1/proposals/DIESEL_INTERNAL_LINK_PROPOSAL.md
+?? docs/seo/batch-1/proposals/DIESEL_TITLE_PROPOSAL.md
+?? docs/seo/batch-1/proposals/TANK_WEIGHT_CONTENT_EXACT_DIFF.md
+?? docs/seo/batch-1/proposals/TANK_WEIGHT_CONTENT_PROPOSAL.md
+?? docs/seo/batch-1/proposals/TANK_WEIGHT_UX_PROPOSAL.md
+?? scripts/test-approved-title-overrides.ts
+?? scripts/test-related-resolver.ts
+?? scripts/test-safe-markdown.tsx
+?? src/components/content/SafeCalculatorMarkdown.tsx
+?? src/components/content/safe-markdown-core.tsx
+?? src/lib/seo/approved-title-overrides.ts
+?? src/lib/seo/related-links.ts

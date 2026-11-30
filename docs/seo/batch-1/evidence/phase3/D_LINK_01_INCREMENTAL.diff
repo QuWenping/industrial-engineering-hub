@@ -1,0 +1,14 @@
+diff --git "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\00_DIESEL_BEFORE.mdx" "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\01_DIESEL_AFTER_D_LINK_01.mdx"
+index 71c2efb..fd7d221 100644
+--- "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\00_DIESEL_BEFORE.mdx"
++++ "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\01_DIESEL_AFTER_D_LINK_01.mdx"
+@@ -78,6 +78,9 @@ Winter solutions: blend #1 diesel (lower wax), add cold-flow improvers, use fuel
+ - Higher viscosity (2-4 cSt) requires viscosity corrections for pump performance (minor at this level)
+ - Diesel oil pipelines use same infrastructure as gasoline/jet fuel in batching
+ 
++For pump and system-curve selection, see the
++[Pump Selection Guide](/guides/pump-selection-guide).
++
+ ### Storage
+ - Above-ground and underground tanks similar to gasoline but lower fire risk
+ - Flash point &gt;52°C means diesel is classified as combustible (not flammable) — less stringent area classification

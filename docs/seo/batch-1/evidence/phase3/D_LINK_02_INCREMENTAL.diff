@@ -1,0 +1,15 @@
+diff --git "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\01_DIESEL_AFTER_D_LINK_01.mdx" "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\02_DIESEL_AFTER_D_LINK_02.mdx"
+index fd7d221..51be08a 100644
+--- "a/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\01_DIESEL_AFTER_D_LINK_01.mdx"
++++ "b/E:\\Projects\\industrial-engineering-hub-seo\\docs\\seo\\batch-1\\evidence\\phase3\\02_DIESEL_AFTER_D_LINK_02.mdx"
+@@ -79,7 +79,9 @@ Winter solutions: blend #1 diesel (lower wax), add cold-flow improvers, use fuel
+ - Diesel oil pipelines use same infrastructure as gasoline/jet fuel in batching
+ 
+ For pump and system-curve selection, see the
+-[Pump Selection Guide](/guides/pump-selection-guide).
++[Pump Selection Guide](/guides/pump-selection-guide). For line sizing and
++friction losses, see the
++[Pipe Pressure Drop Calculation Guide](/guides/pressure-drop-pipes).
+ 
+ ### Storage
+ - Above-ground and underground tanks similar to gasoline but lower fire risk

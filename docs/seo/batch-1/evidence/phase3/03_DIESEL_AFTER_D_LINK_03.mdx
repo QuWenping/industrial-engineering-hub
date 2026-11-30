@@ -1,0 +1,220 @@
+---
+title: "Density of Diesel: 840 kg/m³ at 20°C — Unit Conversion Table"
+description: "Density of diesel is 840 kg/m³ at 20°C (0.84 g/cm³, 52.4 lb/ft³). EN590 allows 820-845 kg/m³ at 15°C. The table covers 0-50°C in g/cm³, lb/ft³ and lb/US gal."
+category: "Fluid"
+keywords: ["diesel density", "density of diesel", "diesel fuel density kg/m³", "diesel properties", "diesel specific gravity", "diesel density vs temperature"]
+updated: "2026-11-18"
+related:
+  - fluid-density-calculator
+  - pump-power-calculator
+  - motor-power-calculator
+  - flow-rate-calculator
+  - heat-transfer-calculator
+  - "/materials/gasoline"
+  - "/materials/oil-crude"
+  - "/materials/water"
+---
+
+## Overview
+
+Diesel fuel is a middle-distillate petroleum product (boiling range ~180-360°C, C₁₀-C₂₅ hydrocarbons) used in compression-ignition (diesel) engines and as heating oil. It is denser, more viscous, and contains more energy per liter than gasoline, and ignites by compression heat rather than spark. Diesel engines are dominant in trucks, ships, rail, construction equipment, and stationary power generation.
+
+<Formula>ρ ≈ 840 kg/m³ (varies 820-860 kg/m³ by grade and temperature; EN590 spec: 820-845 kg/m³ at 15°C)</Formula>
+
+## Grades & Classifications
+
+| Grade | Description | Density at 15°C | Use |
+|---|---|---|---|
+| #2 Diesel (No. 2-D) | Standard highway diesel | 820-845 kg/m³ (EN590); 820-860 kg/m³ (ASTM D975) | Automotive, trucks (most common) |
+| #1 Diesel (No. 1-D) | Lighter, lower viscosity, lower cloud point | 800-830 kg/m³ | Arctic/winter blend, blending with #2 |
+| Heating oil (#2 fuel oil) | Similar to #2 diesel, slightly broader spec | 820-850 kg/m³ | Building heating, boilers |
+| Marine diesel (MDO / DMA) | Marine distillate | up to 890 kg/m³ | Ships (not residual bunker fuel) |
+| B5 / B20 | 5% / 20% biodiesel in petroleum diesel | 835-850 / 840-860 kg/m³ | Fleet blends, renewable mandates |
+| B100 (FAME) | 100% fatty acid methyl ester | 860-900 kg/m³ (EN 14214) | Dedicated biodiesel engines |
+
+Two grades that look identical on a specification sheet can differ in density by 40-60 kg/m³, which is 5-7% of the delivered mass. On a 30,000 L delivery that is roughly 1.5-2 tonnes, so always state the grade and the reference temperature (15°C in ISO/EN practice, 20°C in lab data) when quoting a diesel density value.
+
+## Physical Properties (#2 Diesel, 15°C)
+
+| Property | Value | Notes |
+|---|---|---|
+| Density at 15°C | 820-845 kg/m³ (EN590) | Lower than water |
+| Density at 20°C | ~840 kg/m³ | |
+| Dynamic Viscosity (40°C) | 2.0-4.5 × 10⁻³ Pa·s (2-4.5 cSt) | Must flow at low temperatures |
+| Cetane Number (CN) | 40-55 (min 40 US; min 51 EU) | Higher = easier ignition |
+| Flash Point | &gt;52°C (typical 60-80°C) | Combustible (not flammable like gasoline) |
+| Cloud Point | -10 to -34°C | Wax crystals start forming |
+| Pour Point | -20 to -40°C | Will no longer pour |
+| Lower Heating Value | 43 MJ/kg ≈ 36 MJ/L | ~12% more energy/liter than gasoline |
+| Sulfur Content (ULSD) | &lt;15 ppm (US/EU ultra-low sulfur) | Was up to 5000 ppm before ULSD |
+| Lubricity | Important for fuel injection pumps | ULSD requires additives |
+
+<Callout type="info" title="More Energy Per Liter Than Gasoline" severity="info">
+Diesel's higher density (~840 vs ~750 kg/m³) gives it about 12% more energy per liter than gasoline despite similar energy per kilogram (~43 vs 44 MJ/kg). Combined with diesel engine higher thermal efficiency (40-45% vs 25-30% for gasoline), diesel vehicles achieve 25-40% better fuel economy.
+</Callout>
+
+## Cold Weather Behavior
+
+Diesel contains paraffin wax that crystallizes at low temperatures — the dominant winter operability issue:
+
+| Temperature | Problem |
+|---|---|
+| Cloud Point (CP) | Wax crystals begin to form; fuel clouds; can clog filters |
+| Cold Filter Plugging Point (CFPP) | Fuel will not pass through standard filters |
+| Pour Point (PP) | Fuel ceases to flow entirely |
+
+Winter solutions: blend #1 diesel (lower wax), add cold-flow improvers, use fuel heaters, store tanks indoors.
+
+## Engineering Applications
+
+### Engine Performance
+- Fuel injection pressure: modern common rail at 2000-3000 bar (very high — requires fuel lubricity)
+- Viscosity critical for fuel injection spray pattern; too viscous = poor atomization, too thin = injector leakage
+- Cetane number controls ignition delay; higher CN = quieter, cleaner combustion, better cold start
+- Fuel consumption calculations use density to convert volume to mass
+
+### Pumping & Pipeline
+- Density 840 kg/m³ means centrifugal pump power is 16% less than for water at same head/flow
+- Higher viscosity (2-4 cSt) requires viscosity corrections for pump performance (minor at this level)
+- Diesel oil pipelines use same infrastructure as gasoline/jet fuel in batching
+
+For pump and system-curve selection, see the
+[Pump Selection Guide](/guides/pump-selection-guide). For line sizing and
+friction losses, see the
+[Pipe Pressure Drop Calculation Guide](/guides/pressure-drop-pipes).
+
+### Storage
+- Above-ground and underground tanks similar to gasoline but lower fire risk
+- Flash point &gt;52°C means diesel is classified as combustible (not flammable) — less stringent area classification
+- Water accumulation at tank bottom (diesel can hold dissolved water; free water causes microbial growth)
+- Algae/bacteria at water-fuel interface ("diesel bug") requires biocides and tank maintenance
+
+<Callout type="warning" title="Flash Point Difference From Gasoline" severity="warning">
+Diesel's flash point above 52°C (vs -43°C for gasoline) means diesel does not form ignitable vapor at normal room temperature. You cannot ignite diesel with a match in open air at 20°C — it requires a wick, high temperature (compression ignition), or atomization. This is why diesel is much safer to store and handle, though leaks should still be addressed promptly.
+</Callout>
+
+### Emissions & Environment
+- ULSD required since 2006-2010 globally for on-road use
+- Diesel particulate filters (DPF) capture soot (post-2007 engines)
+- SCR (Selective Catalytic Reduction) uses DEF (AdBlue, urea solution) to reduce NOx
+- Biodiesel (B20 and below) generally compatible with existing infrastructure; B100 requires special materials
+
+<Calculator id="pump-power-calculator" label="Calculate Diesel Pump Power" />
+
+## Summary
+
+Diesel fuel (density ~840 kg/m³, #2 grade) is the primary fuel for heavy transportation and power generation due to high energy density and engine efficiency. Its higher viscosity compared to gasoline is essential for fuel injection lubrication and spray patterns, while its flash point above 52°C makes it significantly safer to handle than gasoline. Cold-flow properties (cloud point, CFPP) are critical engineering parameters in winter operation. Ultra-low sulfur diesel (ULSD, &lt;15 ppm) is now the global standard.
+
+
+## Diesel Density vs Temperature
+
+Diesel density varies significantly with temperature — critical for custody transfer and flow measurement:
+
+| Temperature (°C) | Density (kg/m³) | Correction Factor |
+|---|---|---|
+| 0 | 858 | 1.021 |
+| 5 | 854 | 1.016 |
+| 10 | 849 | 1.011 |
+| 15 | 845 | 1.006 (reference) |
+| 20 | 840 | 1.000 |
+| 25 | 836 | 0.995 |
+| 30 | 832 | 0.990 |
+| 40 | 823 | 0.980 |
+| 50 | 815 | 0.970 |
+
+The correction coefficient is approximately **0.7 kg/m³ per °C** (density decreases as temperature rises). For API gravity conversion: API = (141.5 / SG) - 131.5, where SG = density/1000 at 15°C.
+
+## Diesel Density Unit Conversions
+
+The same diesel density expressed in the units used by different industries. Values are rounded to three significant figures; convert back with the factors listed underneath.
+
+| Temperature | kg/m³ | g/cm³ | kg/L | lb/ft³ | lb/US gal |
+|---|---|---|---|---|---|
+| 0°C | 858 | 0.858 | 0.858 | 53.6 | 7.16 |
+| 15°C (reference) | 845 | 0.845 | 0.845 | 52.8 | 7.05 |
+| 20°C (lab reference) | 840 | 0.840 | 0.840 | 52.4 | 7.01 |
+| 30°C | 832 | 0.832 | 0.832 | 51.9 | 6.94 |
+| 40°C | 823 | 0.823 | 0.823 | 51.4 | 6.87 |
+| 50°C | 815 | 0.815 | 0.815 | 50.9 | 6.80 |
+
+Values above are typical figures quoted by fuel suppliers and standards at each temperature rather than one fuel's exact curve: EN590 permits 820-845 kg/m³ at 15°C, so a single delivery can sit anywhere in that band, and the 0.7 kg/m³ per °C correction given earlier is the average used for custody transfer between 0 and 50°C.
+
+Conversion factors:
+- 1 g/cm³ = 1 kg/L = 1000 kg/m³
+- 1 lb/ft³ = 16.019 kg/m³
+- 1 lb/US gal = 119.83 kg/m³
+- Specific gravity (SG) = density in kg/m³ ÷ 1000, so diesel at 15°C is SG 0.845 and about 36.0 °API
+
+A worked check: 845 kg/m³ × 0.062428 = 52.75 lb/ft³, which rounds to the 52.8 shown above. Because 1 lb/ft³ is 16.019 kg/m³, a US supplier quoting 53 lb/ft³ is describing diesel of roughly 849 kg/m³ — within the normal grade tolerance, not a different fuel.
+
+## Diesel vs Gasoline Density Comparison
+
+| Property | Diesel | Gasoline | Difference |
+|---|---|---|---|
+| Density (15°C) | 820-845 kg/m³ | 715-770 kg/m³ | Diesel ~10% denser |
+| Energy per liter | 36 MJ/L | 32 MJ/L | Diesel ~12% more |
+| Energy per kg | 43 MJ/kg | 44 MJ/kg | Similar |
+| Viscosity (40°C) | 2-4.5 cSt | 0.5-0.8 cSt | Diesel 4-6× higher |
+| Flash point | >52°C | -43°C | Diesel much safer |
+| Cetane/Octane | CN 40-55 | RON 91-98 | Opposite scales |
+
+## Diesel Weight Calculation
+
+To calculate diesel weight from volume:
+
+<Formula>W = V × ρ (Volume × Density)</Formula>
+
+Example: 1000 liters of diesel at 20°C:
+- W = 1.0 m³ × 840 kg/m³ = **840 kg**
+- Compare: 1000 liters of water = 1000 kg (diesel is ~16% lighter)
+- Compare: 1000 liters of gasoline = ~740 kg (diesel is ~14% heavier)
+
+<Calculator id="density-calculator" label="Calculate Diesel Density" />
+
+## Related Engineering Tools
+
+- [Fluid Density Calculator](/tools/fluid-density-calculator) — Calculate density of any fluid
+- [Pump Power Calculator](/tools/pump-power-calculator) — Diesel pumping power requirements
+- [Motor Power Calculator](/tools/motor-power-calculator) — Engine power output estimation
+- [Flow Rate Calculator](/tools/flow-rate-calculator) — Pipeline flow calculations
+- [Heat Transfer Calculator](/tools/heat-transfer-calculator) — Diesel heating/cooling systems
+
+## Diesel Storage Engineering
+
+### Tank Sizing
+- ULSD storage tanks typically sized for 7-30 days of consumption
+- Fill factor 0.85-0.90 (allow ullage for thermal expansion)
+- Underground tanks: double-wall with leak detection
+- Above-ground tanks: dyke/bund capacity ≥ 110% of largest tank
+
+For storage-tank geometry, design pressure, and material-selection fundamentals,
+see [Tank and Vessel Design Basics](/guides/tank-design-basics).
+
+### Material Compatibility
+- Carbon steel: standard for diesel storage (no corrosion issues with ULSD)
+- Stainless steel 304/316: for biodiesel blends (B20+ may affect elastomers)
+- FRP (fiberglass): underground storage, compatible with all diesel grades
+- Seals/gaskets: Buna-N (NBR) for petroleum diesel; Viton for biodiesel blends
+
+## Frequently Asked Questions
+
+**What is the density of diesel fuel in kg/m³?**
+Standard #2 diesel density is 820-845 kg/m³ at 15°C (EN590 specification). At 20°C, typical diesel density is approximately 840 kg/m³. Diesel is about 10% denser than gasoline.
+
+**How much does 1 liter of diesel weigh?**
+One liter of diesel at 20°C weighs approximately 0.84 kg (840 grams). This is lighter than water (1.0 kg/L) but heavier than gasoline (~0.74 kg/L).
+
+**What is the specific gravity of diesel?**
+Specific gravity (SG) of diesel at 15°C is typically 0.82-0.845 (relative to water at 4°C). API gravity is approximately 36-38 degrees.
+
+**How does temperature affect diesel density?**
+Diesel density decreases by approximately 0.7 kg/m³ per 1°C increase in temperature. At 40°C, diesel density drops to ~823 kg/m³. This correction is critical for fuel custody transfer.
+
+**What is the difference between diesel density and API gravity?**
+API gravity = (141.5 / SG) - 131.5. For diesel with SG 0.84: API = (141.5/0.84) - 131.5 = 37.0°API. Lower API gravity means denser fluid.
+
+**What is diesel density in lb/ft³ and lb per US gallon?**
+At 20°C, diesel at 840 kg/m³ converts to 52.4 lb/ft³ and 7.01 lb/US gal. At the 15°C custody-transfer reference (845 kg/m³) the same fuel is 52.8 lb/ft³ and 7.05 lb/US gal. The conversion factors are 1 lb/ft³ = 16.019 kg/m³ and 1 lb/US gal = 119.83 kg/m³.
+
+**Do biodiesel blends have a different density from petroleum diesel?**
+Yes. B5 is typically 835-850 kg/m³ and B20 is 840-860 kg/m³ at 15°C, both slightly above the 820-845 kg/m³ petroleum range because FAME itself is 860-900 kg/m³. The shift is small per litre but changes delivered mass and volumetric fuel consumption by 1-3%, and on high-blend fuels it also affects injector timing assumptions.
