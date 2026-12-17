@@ -48,7 +48,7 @@ export const APPROVED_TITLE_OVERRIDES: Readonly<Record<string, string>> = {
   "/guides/seal-selection-guide": "Mechanical Seal Selection Guide | IE Studio",
   "/guides/steam-trap-selection": "Steam Trap Selection and Management | IE Studio",
   "/guides/steel-material-properties": "Steel Material Properties Guide | IE Studio",
-  "/materials/natural-gas": "Natural Gas Density & Properties | IE Studio",
+  "/materials/natural-gas": "Natural Gas Density: ~0.8 kg/m³ (ISO 0.72-0.85) | IE Studio",
   "/projects/beijing-tianjiayuan-plant-factory": "Beijing Shoucheng Tianjiayuan Plant Factory | IE Studio",
   "/projects/cosco-shipping-dalian-logistics": "COSCO Shipping (Dalian) Logistics Project | IE Studio",
   "/projects/dalian-bear-cave-street": "Dalian Bear Cave Street — Wisdom Park D4 | IE Studio",
