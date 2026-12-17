@@ -25,7 +25,8 @@ const EXPECTED_OVERRIDES: Readonly<Record<string, string>> = {
   "/guides/seal-selection-guide": "Mechanical Seal Selection Guide | IE Studio",
   "/guides/steam-trap-selection": "Steam Trap Selection and Management | IE Studio",
   "/guides/steel-material-properties": "Steel Material Properties Guide | IE Studio",
-  "/materials/natural-gas": "Natural Gas Density & Properties | IE Studio",
+  "/materials/diesel": "Diesel Density: 820-845 kg/m³ (EN590) | IE Studio",
+  "/materials/natural-gas": "Natural Gas Density: ~0.8 kg/m³ (ISO 0.72-0.85) | IE Studio",
   "/projects/beijing-tianjiayuan-plant-factory": "Beijing Shoucheng Tianjiayuan Plant Factory | IE Studio",
   "/projects/cosco-shipping-dalian-logistics": "COSCO Shipping (Dalian) Logistics Project | IE Studio",
   "/projects/dalian-bear-cave-street": "Dalian Bear Cave Street — Wisdom Park D4 | IE Studio",
@@ -69,10 +70,10 @@ const EXPECTED_OVERRIDES: Readonly<Record<string, string>> = {
 const expectedPaths = Object.keys(EXPECTED_OVERRIDES);
 const expectedTitles = Object.values(EXPECTED_OVERRIDES);
 
-assert.equal(Object.keys(APPROVED_TITLE_OVERRIDES).length, 56, "allowlist must contain exactly 56 pages");
-assert.equal(new Set(expectedPaths).size, 56, "owner matrix paths must be unique");
+assert.equal(Object.keys(APPROVED_TITLE_OVERRIDES).length, 57, "allowlist must contain exactly 57 pages");
+assert.equal(new Set(expectedPaths).size, 57, "owner matrix paths must be unique");
 assert.deepEqual({ ...APPROVED_TITLE_OVERRIDES }, EXPECTED_OVERRIDES, "allowlist must exactly match the owner decision matrix");
-assert.equal(new Set(expectedTitles).size, 56, "candidate titles must not introduce exact duplicates");
+assert.equal(new Set(expectedTitles).size, 57, "candidate titles must not introduce exact duplicates");
 
 for (const [path, title] of Object.entries(EXPECTED_OVERRIDES)) {
   assert.ok(title.endsWith(" | IE Studio"), `${path} must retain the IE Studio brand signal`);

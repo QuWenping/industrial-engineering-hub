@@ -5,8 +5,8 @@
   "priority": "P0",
   "description": "Calculate empty weight of cylindrical steel tanks and vessels plus weight when filled with liquid.",
   "seo": {
-    "title": "Tank Weight Calculator - Steel Vessel Weight (Empty & Filled)",
-    "description": "Calculate tank weight for steel vessels and pressure tanks. Empty weight + liquid-filled weight, with vertical, horizontal, cone-bottom and dished-head structures plus carbon steel, stainless and aluminum density. Formula explanation, steel density table and sizing examples for fabrication and transport.",
+    "title": "Tank Weight Calculator - Weight of a Tank (Empty & Filled)",
+    "description": "Weight of a tank, empty or filled, in kg. Tank weight calculator for steel, stainless and aluminum: vertical, horizontal, cone-bottom and dished-head vessels.",
     "keyword": "tank weight calculator"
   },
   "formula": {
